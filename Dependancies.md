@@ -1,0 +1,2 @@
+-  sudo pip3 install -U nltk
+-  sudo pip3 install -U numpy
