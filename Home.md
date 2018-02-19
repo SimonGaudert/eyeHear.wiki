@@ -1,3 +1,4 @@
 Welcome to the eyeHear wiki!
 
-Run flask server on port 5000 by running: python3 testAPI.py
+- Run flask server by running: python3 testAPI.py
+- Visit localhost:5000
